@@ -1,0 +1,52 @@
+{
+  "proyecto": "Predicción del riesgo de enfermedad coronaria a 10 años (Framingham)",
+  "fecha": "2026-12-10T20:48:09",
+  "modelo": "Regresión logística",
+  "hiperparametros": {
+    "C": 0.01,
+    "solver": "lbfgs"
+  },
+  "metrica_principal": "F1 de la clase 1",
+  "variables_entrada": [
+    "male",
+    "age",
+    "prevalentHyp",
+    "diabetes",
+    "totChol",
+    "sysBP",
+    "glucose"
+  ],
+  "rangos_validos": {
+    "age": [
+      18,
+      100
+    ],
+    "totChol": [
+      100,
+      700
+    ],
+    "sysBP": [
+      70,
+      300
+    ],
+    "glucose": [
+      40,
+      500
+    ]
+  },
+  "clase_positiva": "TenYearCHD = 1 (desarrolla enfermedad coronaria a 10 años)",
+  "metricas_prueba": {
+    "F1 prueba": 0.3522,
+    "Sensibilidad": 0.6114,
+    "Precisión": 0.2474,
+    "Exactitud": 0.6588,
+    "ROC-AUC": 0.6949
+  },
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "joblib": "1.6.0"
+  }
+}
